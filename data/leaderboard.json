@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "updatedAt": null,
+  "wealthIntegration": {
+    "connected": false,
+    "source": "unconfigured",
+    "currency": "Coins",
+    "lastSyncedAt": null,
+    "note": "Integrasi ekonomi real-time dari server Minecraft Bedrock belum terhubung. Tidak ada data dummy yang ditampilkan di leaderboard produksi."
+  },
+  "wealthFeed": [],
+  "internalPoints": []
+}
