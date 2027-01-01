@@ -9,8 +9,8 @@ window.EVERMOON_CONFIG = {
   // Pengaturan Server Minecraft (Hanya Bedrock Edition)
   minecraft: {
     name: "EVERMOON SMP",
-    ip: "",   // Contoh: "play.evermoonsmp.my.id"
-    port: "", // Contoh: "19132"
+    ip: "play.evermoonsmp.my.id",   // Contoh: "play.evermoonsmp.my.id"
+    port: "19132", // Contoh: "19132"
   },
 
   // Link Grup WhatsApp Resmi
